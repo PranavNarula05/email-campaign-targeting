@@ -1,0 +1,7 @@
+,Mens E-Mail,Womens E-Mail,No e-mail (uplift <= 0)
+Mens only | New,0.932,0.068,0.0
+Mens only | Existing,0.638,0.12,0.242
+Womens only | New,0.136,0.864,0.0
+Womens only | Existing,0.754,0.244,0.002
+Mens & Womens | New,0.87,0.102,0.028
+Mens & Womens | Existing,0.964,0.008,0.028
